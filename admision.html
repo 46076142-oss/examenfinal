@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admisión y contacto | Facultad de Ciencias Sociales</title>
+  <meta name="description" content="Requisitos, etapas de admisión y formulario para solicitar información sobre la Licenciatura en Innovación Social y Desarrollo Comunitario.">
+  <meta name="theme-color" content="#12355b">
+  <!-- Bootstrap 5.3 (copia local para que el sitio funcione sin conexión).
+       Alternativa CDN: https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css -->
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html" aria-label="Facultad de Ciencias Sociales, ir al inicio">
+          <svg class="navbar-brand-mark" width="38" height="38" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#f2b134"/><path d="M10 28V14l10-6 10 6v14" fill="none" stroke="#0c2440" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="20" r="3.500" fill="#0c2440"/><path d="M13 28h14" stroke="#0c2440" stroke-width="3" stroke-linecap="round"/></svg>
+          <span>Ciencias Sociales<small>Facultad</small></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="programa.html">El programa</a></li>
+            <li class="nav-item"><a class="nav-link active" href="admision.html" aria-current="page">Admisión y contacto</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-accent" href="admision.html#formulario">Solicitar información</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <div class="bc-bar"><div class="container">
+      <nav aria-label="Ruta de navegación"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Inicio</a></li><li class="breadcrumb-item active" aria-current="page">Admisión y contacto</li></ol></nav>
+    </div></div>
+
+    <header class="page-header">
+      <div class="container">
+        <h1>Admisión y contacto</h1>
+        <p class="lead">Sigue cuatro pasos sencillos y solicita información personalizada con nuestro equipo.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="t-proceso">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5">
+            <h2 id="t-proceso" class="section-title mb-4">Proceso de admisión</h2>
+            <ol class="steps">
+              <li><h3>Solicita información</h3><p class="mb-0">Completa el formulario y recibe orientación académica.</p></li>
+              <li><h3>Registra tu postulación</h3><p class="mb-0">Presenta tu documento de identidad y certificado de estudios secundarios.</p></li>
+              <li><h3>Entrevista personal</h3><p class="mb-0">Conversación de 20 minutos sobre tus intereses y motivaciones.</p></li>
+              <li><h3>Resultados y matrícula</h3><p class="mb-0">Recibirás tu resultado por correo y las instrucciones de matrícula.</p></li>
+            </ol>
+            <h2 class="h4 mt-4">Requisitos</h2>
+            <ul class="check-list">
+              <li>Certificado de estudios secundarios completos.</li>
+              <li>Copia del documento de identidad.</li>
+              <li>Carta breve de motivación (máximo una página).</li>
+            </ul>
+            <p class="d-flex gap-2 align-items-start mt-4 mb-0"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.100 7-11a7 7 0 0 0-14 0c0 4.900 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Av. Universitaria 1234, Pabellón C. Lunes a viernes, de 9:00 a 17:00.</span></p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="form-card" id="formulario">
+              <h2 class="section-title mb-3">Solicita información</h2>
+              <p>Los campos marcados con <span class="req" style="color:#a61e1e" aria-hidden="true">*</span><span class="visually-hidden">asterisco</span> son obligatorios.</p>
+
+              <div id="estadoForm" role="status" aria-live="polite" aria-atomic="true"></div>
+
+              <form id="formContacto" novalidate>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label for="nombre" class="form-label">Nombres y apellidos <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" autocomplete="name" required minlength="5" aria-describedby="ayuda-nombre err-nombre">
+                    <div id="ayuda-nombre" class="form-text">Escribe tu nombre completo, como figura en tu documento.</div>
+                    <div id="err-nombre" class="invalid-feedback">Escribe tu nombre y apellido (mínimo 5 caracteres).</div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="correo" class="form-label">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+                    <input type="email" class="form-control" id="correo" name="correo" autocomplete="email" required aria-describedby="err-correo">
+                    <div id="err-correo" class="invalid-feedback">Ingresa un correo válido, por ejemplo nombre@dominio.com.</div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="telefono" class="form-label">Teléfono celular <span class="req" aria-hidden="true">*</span></label>
+                    <input type="tel" class="form-control" id="telefono" name="telefono" autocomplete="tel" inputmode="numeric" required pattern="[0-9]{9}" maxlength="9" aria-describedby="ayuda-tel err-telefono">
+                    <div id="ayuda-tel" class="form-text">9 dígitos, sin espacios.</div>
+                    <div id="err-telefono" class="invalid-feedback">El teléfono debe tener exactamente 9 dígitos numéricos.</div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="especialidad" class="form-label">Línea de interés <span class="req" aria-hidden="true">*</span></label>
+                    <select class="form-select" id="especialidad" name="especialidad" required aria-describedby="err-especialidad">
+                      <option value="" selected disabled>Selecciona una opción</option>
+                      <option>Políticas públicas</option>
+                      <option>Desarrollo local</option>
+                      <option>Datos y evaluación</option>
+                      <option>Aún no lo sé</option>
+                    </select>
+                    <div id="err-especialidad" class="invalid-feedback">Selecciona una línea de interés.</div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <fieldset>
+                      <legend class="form-label fs-6">¿Cómo prefieres que te contactemos?</legend>
+                      <div class="form-check"><input class="form-check-input" type="radio" name="medio" id="medioCorreo" value="correo" checked><label class="form-check-label" for="medioCorreo">Correo</label></div>
+                      <div class="form-check"><input class="form-check-input" type="radio" name="medio" id="medioTel" value="telefono"><label class="form-check-label" for="medioTel">Llamada o WhatsApp</label></div>
+                    </fieldset>
+                  </div>
+                  <div class="col-12">
+                    <label for="mensaje" class="form-label">Mensaje (opcional)</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" maxlength="400" aria-describedby="contador"></textarea>
+                    <div id="contador" class="form-text">0 / 400 caracteres</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="acepto" name="acepto" required aria-describedby="err-acepto">
+                      <label class="form-check-label" for="acepto">Acepto que la Facultad use mis datos para contactarme sobre el programa. <span class="req" aria-hidden="true">*</span></label>
+                      <div id="err-acepto" class="invalid-feedback">Debes aceptar el uso de tus datos para poder enviar la solicitud.</div>
+                    </div>
+                  </div>
+                  <div class="col-12 d-grid d-sm-flex gap-2">
+                    <button type="submit" class="btn btn-primary btn-lg">Enviar solicitud</button>
+                    <button type="reset" class="btn btn-outline-primary btn-lg">Limpiar formulario</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="t-faq">
+      <div class="container">
+        <h2 id="t-faq" class="section-title">Preguntas frecuentes</h2>
+        <div class="accordion mt-4" id="faq">
+          <div class="accordion-item"><h3 class="accordion-header" id="h-f1"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="false" aria-controls="f1">¿Existen becas o descuentos?</button></h3>
+            <div id="f1" class="accordion-collapse collapse" aria-labelledby="h-f1" data-bs-parent="#faq"><div class="accordion-body">Sí. La Facultad ofrece becas por mérito y apoyo socioeconómico. Un asesor te explicará los requisitos al contactarte.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header" id="h-f2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">¿Puedo postular si trabajo?</button></h3>
+            <div id="f2" class="accordion-collapse collapse" aria-labelledby="h-f2" data-bs-parent="#faq"><div class="accordion-body">El programa es de turno diurno con apoyo virtual. Escríbenos para evaluar opciones de horario.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header" id="h-f3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">¿Hay apoyos para estudiantes con discapacidad?</button></h3>
+            <div id="f3" class="accordion-collapse collapse" aria-labelledby="h-f3" data-bs-parent="#faq"><div class="accordion-body">Sí. Contamos con materiales en formatos accesibles, ajustes razonables en evaluaciones y asesoría individual desde la matrícula.</div></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-5">
+          <h2>Facultad de Ciencias Sociales</h2>
+          <p>Formamos profesionales que investigan, interpretan y transforman la realidad social con ética, evidencia y compromiso con las comunidades.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="programa.html">El programa</a></li>
+            <li><a href="admision.html">Admisión y contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2>Contacto</h2>
+          <address class="mb-0">
+            <p class="mb-1">Av. Universitaria 1234, Pabellón C</p>
+            <p class="mb-1">Teléfono: <a href="tel:+5116001234">(01) 600 1234</a></p>
+            <p class="mb-0">Correo: <a href="mailto:admision.sociales@example.edu">admision.sociales@example.edu</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span id="anio">2026</span> Facultad de Ciencias Sociales. Proyecto académico de diseño web </p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="btnTop" aria-label="Volver al inicio de la página"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
